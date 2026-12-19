@@ -1,0 +1,43 @@
+{
+  "version": "review-r2-20261203",
+  "purpose": "New development comparison; not a replacement of old confirmation",
+  "panel_sha256": "cc919446605a0ad7a434e9527b350a47f05ee79f68c79ffb2fd98c53fc27d923",
+  "development_dates": [
+    "2008-12-31",
+    "2020-06-30",
+    "2025-06-30"
+  ],
+  "sizes": [
+    1000,
+    2000
+  ],
+  "seeds": [
+    8300000,
+    8300001,
+    8300002,
+    8300003,
+    8300004,
+    8300005,
+    8300006,
+    8300007
+  ],
+  "noise_levels": [
+    0.0,
+    0.15
+  ],
+  "interbank": 0.020161871576901007,
+  "lower_steps": 8,
+  "timing_repetitions": 4,
+  "workers": 1,
+  "blas_threads": 1,
+  "guard": 1e-08,
+  "clearing_tolerance": "1e-14 * sum(b), maximum scenario L1 step",
+  "train_shocks": 128,
+  "test_shocks": 1024,
+  "attempt_budget": "4*n",
+  "estimand": "Paired geometric CPU ratio; stage costs, cleared candidates, membership and trace agreement; separate initial/later decisions",
+  "selection": "All listed contexts; no favourable outcome selection",
+  "inference": "Descriptive 95% seed-block bootstrap, dates fixed within seeds; no primary threshold claim. Prospective confirmatory design and power remain a later gate.",
+  "numerical_policy": "Stable mean utility changes; exact rational feasibility sign on represented utility arrays near zero",
+  "prior_results": "Archived v6/R1 timings do not establish R2 performance"
+}

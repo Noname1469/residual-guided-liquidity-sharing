@@ -1,0 +1,122 @@
+[
+  {
+    "parameter": "distress",
+    "value": 0.0,
+    "n": 50,
+    "gain_bp": 0.0
+  },
+  {
+    "parameter": "distress",
+    "value": 0.5,
+    "n": 50,
+    "gain_bp": 0.0
+  },
+  {
+    "parameter": "distress",
+    "value": 1.0,
+    "n": 50,
+    "gain_bp": 166.26065247927278
+  },
+  {
+    "parameter": "distress",
+    "value": 1.5,
+    "n": 50,
+    "gain_bp": 209.62373327496104
+  },
+  {
+    "parameter": "distress",
+    "value": 2.0,
+    "n": 50,
+    "gain_bp": 210.2544655189238
+  },
+  {
+    "parameter": "distress",
+    "value": 3.0,
+    "n": 50,
+    "gain_bp": 212.47943141175065
+  },
+  {
+    "parameter": "distress",
+    "value": 0.0,
+    "n": 250,
+    "gain_bp": 0.0
+  },
+  {
+    "parameter": "distress",
+    "value": 0.5,
+    "n": 250,
+    "gain_bp": 0.0
+  },
+  {
+    "parameter": "distress",
+    "value": 1.0,
+    "n": 250,
+    "gain_bp": 161.86525543434
+  },
+  {
+    "parameter": "distress",
+    "value": 1.5,
+    "n": 250,
+    "gain_bp": 265.83712066761314
+  },
+  {
+    "parameter": "distress",
+    "value": 2.0,
+    "n": 250,
+    "gain_bp": 268.99810437406524
+  },
+  {
+    "parameter": "distress",
+    "value": 3.0,
+    "n": 250,
+    "gain_bp": 275.7129763267515
+  },
+  {
+    "parameter": "comp_cap",
+    "value": 0.0,
+    "n": 50,
+    "gain_bp": 0.2537377602336268
+  },
+  {
+    "parameter": "comp_cap",
+    "value": 0.05,
+    "n": 50,
+    "gain_bp": 89.95027742335157
+  },
+  {
+    "parameter": "comp_cap",
+    "value": 0.25,
+    "n": 50,
+    "gain_bp": 210.2544655189238
+  },
+  {
+    "parameter": "comp_cap",
+    "value": 1.0,
+    "n": 50,
+    "gain_bp": 252.4577577134926
+  },
+  {
+    "parameter": "comp_cap",
+    "value": 0.0,
+    "n": 250,
+    "gain_bp": 0.09605699429314342
+  },
+  {
+    "parameter": "comp_cap",
+    "value": 0.05,
+    "n": 250,
+    "gain_bp": 102.67735609872153
+  },
+  {
+    "parameter": "comp_cap",
+    "value": 0.25,
+    "n": 250,
+    "gain_bp": 268.99810437406524
+  },
+  {
+    "parameter": "comp_cap",
+    "value": 1.0,
+    "n": 250,
+    "gain_bp": 392.077605210979
+  }
+]

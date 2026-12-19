@@ -1,0 +1,79 @@
+{
+  "case_count": 8004,
+  "joint_target_met": false,
+  "method_results": 33880,
+  "oracle_cases": 120,
+  "primary_family": "four one-sided tests, Bonferroni alpha=.0125 each; fixed date average within independent seed blocks; conditional simulation inference, not bank population inference",
+  "scope": "Economic effects within v5 clearing policy with limited FFIEC proxy; abstract settlements; not observed crises, no DSIC claim, not full V6 theory protocol.",
+  "selected_method": "dense_bound",
+  "strategy_target_records": 2886,
+  "strong_reference": "dense_warm (same warm/cached engine, unpruned global proposal pool)",
+  "tests": [
+    {
+      "bootstrap_reps": 4000,
+      "cpu_geomean_ratio": 0.7967461612267525,
+      "cpu_one_sided_upper_ratio": 0.7995917988365201,
+      "cpu_p": 0.0052572567078598776,
+      "cpu_pass": true,
+      "cpu_ratio_descriptive_ci95": [
+        0.7942514867698348,
+        0.7992096578847151
+      ],
+      "dates": [
+        "2006-12-31",
+        "2010-12-31",
+        "2015-12-31",
+        "2017-12-31",
+        "2021-12-31",
+        "2023-06-30",
+        "2025-12-31",
+        "2026-03-31"
+      ],
+      "mean_gain_bp": 373.9014187311401,
+      "n": 1000,
+      "quality_descriptive_ci95": [
+        18.176769099409583,
+        19.193654981243505
+      ],
+      "quality_mean_margin_bp": 18.69507093655701,
+      "quality_one_sided_lower": 18.12543341302237,
+      "quality_p": 1.1730118097067718e-174,
+      "quality_pass": true,
+      "reference_mean_gain_bp": 373.9014187311401,
+      "seed_blocks": 256
+    },
+    {
+      "bootstrap_reps": 4000,
+      "cpu_geomean_ratio": 0.807451153092595,
+      "cpu_one_sided_upper_ratio": 0.8095420126049234,
+      "cpu_p": 0.9999999999999872,
+      "cpu_pass": false,
+      "cpu_ratio_descriptive_ci95": [
+        0.8055778483391046,
+        0.8092246263159364
+      ],
+      "dates": [
+        "2006-12-31",
+        "2010-12-31",
+        "2015-12-31",
+        "2017-12-31",
+        "2021-12-31",
+        "2023-06-30",
+        "2025-12-31",
+        "2026-03-31"
+      ],
+      "mean_gain_bp": 455.73488812149424,
+      "n": 2000,
+      "quality_descriptive_ci95": [
+        22.37832805833891,
+        23.187243779603733
+      ],
+      "quality_mean_margin_bp": 22.786744406074742,
+      "quality_one_sided_lower": 22.32640397521933,
+      "quality_p": 8.935847448798944e-219,
+      "quality_pass": true,
+      "reference_mean_gain_bp": 455.73488812149424,
+      "seed_blocks": 256
+    }
+  ]
+}

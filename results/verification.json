@@ -1,0 +1,42 @@
+{
+  "archive_sha256": "8865bfd12f297fb5add1c238bdc1597dadbac40e3a4133f55eebfe0706e19c6d",
+  "manifest_files_verified": 1026,
+  "method_rows": 33880,
+  "unique_cases": 8004,
+  "primary_recalculated": [
+    {
+      "n": 1000,
+      "cases": 2048,
+      "seed_blocks": 256,
+      "mean_gain_bp": 373.90141873114004,
+      "cpu_ratio": 0.7967461612267525,
+      "cpu_upper": 0.7995917988365201,
+      "quality_lower": 18.12543341302238,
+      "max_gain_difference_bp": 0.0,
+      "calls_reference": 2173463.0,
+      "pruned": 539902.0,
+      "faster_cases": 2045
+    },
+    {
+      "n": 2000,
+      "cases": 2048,
+      "seed_blocks": 256,
+      "mean_gain_bp": 455.73488812149446,
+      "cpu_ratio": 0.807451153092595,
+      "cpu_upper": 0.8095420126049234,
+      "quality_lower": 22.32640397521933,
+      "max_gain_difference_bp": 0.0,
+      "calls_reference": 3118160.0,
+      "pruned": 690394.0,
+      "faster_cases": 2046
+    }
+  ],
+  "oracle": {
+    "economic_potential_bp": 532.0025862219737,
+    "participation_gap_bp": 175.57332901152589,
+    "dense_bound_search_gap_bp": 24.7945682636162,
+    "realized_train_gain_bp": 331.63468894683166,
+    "partition_evaluations": 1340484
+  },
+  "scope": "Recalculation from all-case metrics; audit-lite contains a sample of raw cases, not all raw outputs. No full experiment rerun."
+}

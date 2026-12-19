@@ -1,0 +1,392 @@
+[
+  {
+    "metrics": {
+      "member_ir_violation_difference": {
+        "ci95": [
+          -0.07970996142813148,
+          -0.04290824629411171
+        ],
+        "mean": -0.060408237829927484
+      },
+      "nash_fraction_selected_gain_gt_1bp": {
+        "ci95": [
+          0.392578125,
+          0.486328125
+        ],
+        "mean": 0.439453125
+      },
+      "nash_gain_bp": {
+        "ci95": [
+          171.2021384718701,
+          234.48968131873787
+        ],
+        "mean": 202.80063320640988
+      },
+      "nash_positive_part_selected_gain_asset_bp": {
+        "ci95": [
+          45.54097793587701,
+          69.08515559943099
+        ],
+        "mean": 56.8583115484145
+      },
+      "nash_signed_selected_gain_asset_bp": {
+        "ci95": [
+          45.33261531424586,
+          68.90248692570509
+        ],
+        "mean": 56.66796165121075
+      },
+      "robust_fraction_selected_gain_gt_1bp": {
+        "ci95": [
+          0.330078125,
+          0.40625
+        ],
+        "mean": 0.369140625
+      },
+      "robust_gain_bp": {
+        "ci95": [
+          151.58860757974375,
+          217.04250471410938
+        ],
+        "mean": 183.57812566556657
+      },
+      "robust_minus_90pct_nash_bp": {
+        "ci95": [
+          -6.189671387003684,
+          8.189067701355643
+        ],
+        "mean": 1.057555779797644
+      },
+      "robust_positive_part_selected_gain_asset_bp": {
+        "ci95": [
+          43.61154207793034,
+          73.07237187354352
+        ],
+        "mean": 57.18125428660758
+      },
+      "robust_signed_selected_gain_asset_bp": {
+        "ci95": [
+          43.38621865302763,
+          72.95041509620029
+        ],
+        "mean": 56.99718965891194
+      }
+    },
+    "n": 50,
+    "scope": "descriptive; deviation selected on train, evaluated once on test; fixed targets; not a bound on regret or proof of IC",
+    "seed_blocks": 32,
+    "stage": "confirm_mechanism"
+  },
+  {
+    "metrics": {
+      "member_ir_violation_difference": {
+        "ci95": [
+          -0.07266372069270464,
+          -0.03836426029677317
+        ],
+        "mean": -0.05497118005175401
+      },
+      "nash_fraction_selected_gain_gt_1bp": {
+        "ci95": [
+          0.267578125,
+          0.33203125
+        ],
+        "mean": 0.30078125
+      },
+      "nash_gain_bp": {
+        "ci95": [
+          163.64234567314637,
+          213.67185901099032
+        ],
+        "mean": 188.38534377608323
+      },
+      "nash_positive_part_selected_gain_asset_bp": {
+        "ci95": [
+          13.348527921571288,
+          30.15904328364906
+        ],
+        "mean": 20.972871109345075
+      },
+      "nash_signed_selected_gain_asset_bp": {
+        "ci95": [
+          13.22957796880532,
+          30.040638926570185
+        ],
+        "mean": 20.852149719269416
+      },
+      "robust_fraction_selected_gain_gt_1bp": {
+        "ci95": [
+          0.203125,
+          0.275390625
+        ],
+        "mean": 0.240234375
+      },
+      "robust_gain_bp": {
+        "ci95": [
+          133.40205991064906,
+          185.18510775764463
+        ],
+        "mean": 159.60060149518242
+      },
+      "robust_minus_90pct_nash_bp": {
+        "ci95": [
+          -21.616767289200446,
+          -0.3438518199610293
+        ],
+        "mean": -9.946207903292496
+      },
+      "robust_positive_part_selected_gain_asset_bp": {
+        "ci95": [
+          8.40046714861059,
+          22.45146551113344
+        ],
+        "mean": 14.893372300847751
+      },
+      "robust_signed_selected_gain_asset_bp": {
+        "ci95": [
+          8.349281314232837,
+          22.413864615184043
+        ],
+        "mean": 14.85028021719558
+      }
+    },
+    "n": 250,
+    "scope": "descriptive; deviation selected on train, evaluated once on test; fixed targets; not a bound on regret or proof of IC",
+    "seed_blocks": 32,
+    "stage": "confirm_mechanism"
+  },
+  {
+    "metrics": {
+      "member_ir_violation_difference": {
+        "ci95": [
+          -0.12571304563492058,
+          -0.03771122685185184
+        ],
+        "mean": -0.07958002645502645
+      },
+      "nash_fraction_selected_gain_gt_1bp": {
+        "ci95": [
+          0.3611111111111111,
+          0.5694444444444445
+        ],
+        "mean": 0.46527777777777785
+      },
+      "nash_gain_bp": {
+        "ci95": [
+          100.95883119458433,
+          219.3991172095782
+        ],
+        "mean": 155.7885812506331
+      },
+      "nash_positive_part_selected_gain_asset_bp": {
+        "ci95": [
+          34.19888453315193,
+          129.13094223987963
+        ],
+        "mean": 75.5646543192711
+      },
+      "nash_signed_selected_gain_asset_bp": {
+        "ci95": [
+          33.98281446927773,
+          128.91997815935187
+        ],
+        "mean": 75.37467567944908
+      },
+      "robust_fraction_selected_gain_gt_1bp": {
+        "ci95": [
+          0.3194444444444445,
+          0.5000000000000001
+        ],
+        "mean": 0.40972222222222227
+      },
+      "robust_gain_bp": {
+        "ci95": [
+          83.37003869189118,
+          193.77511611806202
+        ],
+        "mean": 133.3823950659813
+      },
+      "robust_minus_90pct_nash_bp": {
+        "ci95": [
+          -21.639022960019172,
+          5.210788364198299
+        ],
+        "mean": -6.827328059588449
+      },
+      "robust_positive_part_selected_gain_asset_bp": {
+        "ci95": [
+          24.24632965412612,
+          83.17707867937742
+        ],
+        "mean": 49.85873604480391
+      },
+      "robust_signed_selected_gain_asset_bp": {
+        "ci95": [
+          24.23777190072081,
+          83.17473324101911
+        ],
+        "mean": 49.81048966997789
+      }
+    },
+    "n": 10,
+    "scope": "descriptive; deviation selected on train, evaluated once on test; fixed targets; not a bound on regret or proof of IC",
+    "seed_blocks": 24,
+    "stage": "screen_mechanism"
+  },
+  {
+    "metrics": {
+      "member_ir_violation_difference": {
+        "ci95": [
+          -0.08298805957180411,
+          -0.03303016654284875
+        ],
+        "mean": -0.05672334679042625
+      },
+      "nash_fraction_selected_gain_gt_1bp": {
+        "ci95": [
+          0.28472222222222215,
+          0.43750000000000006
+        ],
+        "mean": 0.3611111111111111
+      },
+      "nash_gain_bp": {
+        "ci95": [
+          100.2100759089705,
+          194.25075837605354
+        ],
+        "mean": 143.47071441723202
+      },
+      "nash_positive_part_selected_gain_asset_bp": {
+        "ci95": [
+          34.771124763030016,
+          92.09891213671645
+        ],
+        "mean": 61.55940314346149
+      },
+      "nash_signed_selected_gain_asset_bp": {
+        "ci95": [
+          34.49340567474727,
+          91.86088156453344
+        ],
+        "mean": 61.27708138907958
+      },
+      "robust_fraction_selected_gain_gt_1bp": {
+        "ci95": [
+          0.2986111111111111,
+          0.46527777777777773
+        ],
+        "mean": 0.3819444444444444
+      },
+      "robust_gain_bp": {
+        "ci95": [
+          82.65878207464708,
+          170.43532873539456
+        ],
+        "mean": 121.94693243992428
+      },
+      "robust_minus_90pct_nash_bp": {
+        "ci95": [
+          -27.69383332739633,
+          7.720214943628157
+        ],
+        "mean": -7.176710535584527
+      },
+      "robust_positive_part_selected_gain_asset_bp": {
+        "ci95": [
+          28.73728389995641,
+          92.84192124344648
+        ],
+        "mean": 56.81864614663126
+      },
+      "robust_signed_selected_gain_asset_bp": {
+        "ci95": [
+          28.703090963756534,
+          92.8353216519978
+        ],
+        "mean": 56.78328873138969
+      }
+    },
+    "n": 50,
+    "scope": "descriptive; deviation selected on train, evaluated once on test; fixed targets; not a bound on regret or proof of IC",
+    "seed_blocks": 24,
+    "stage": "screen_mechanism"
+  },
+  {
+    "metrics": {
+      "member_ir_violation_difference": {
+        "ci95": [
+          -0.07013043203034496,
+          -0.025915617026385777
+        ],
+        "mean": -0.046691018742200475
+      },
+      "nash_fraction_selected_gain_gt_1bp": {
+        "ci95": [
+          0.2569444444444445,
+          0.3819444444444445
+        ],
+        "mean": 0.3194444444444444
+      },
+      "nash_gain_bp": {
+        "ci95": [
+          120.48207047355481,
+          219.9999075974425
+        ],
+        "mean": 167.06821734687
+      },
+      "nash_positive_part_selected_gain_asset_bp": {
+        "ci95": [
+          10.970687815211274,
+          85.32394523442889
+        ],
+        "mean": 39.86926640205619
+      },
+      "nash_signed_selected_gain_asset_bp": {
+        "ci95": [
+          10.671343748263224,
+          84.98648092416522
+        ],
+        "mean": 39.62128220436315
+      },
+      "robust_fraction_selected_gain_gt_1bp": {
+        "ci95": [
+          0.2222222222222222,
+          0.3472222222222223
+        ],
+        "mean": 0.2847222222222222
+      },
+      "robust_gain_bp": {
+        "ci95": [
+          101.75971890706478,
+          200.36195110703648
+        ],
+        "mean": 147.31776213257294
+      },
+      "robust_minus_90pct_nash_bp": {
+        "ci95": [
+          -14.272238648795257,
+          7.184501999529385
+        ],
+        "mean": -3.0436334796100737
+      },
+      "robust_positive_part_selected_gain_asset_bp": {
+        "ci95": [
+          3.505665715297287,
+          60.8874277316694
+        ],
+        "mean": 28.24318793696716
+      },
+      "robust_signed_selected_gain_asset_bp": {
+        "ci95": [
+          3.3736111426428845,
+          60.821222456026796
+        ],
+        "mean": 28.152223275041084
+      }
+    },
+    "n": 250,
+    "scope": "descriptive; deviation selected on train, evaluated once on test; fixed targets; not a bound on regret or proof of IC",
+    "seed_blocks": 24,
+    "stage": "screen_mechanism"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "dense_bound_search_gap_bp": 1.6153745008296028e-10,
+    "economic_potential_bp": 1353.7182572081726,
+    "id": "oracle_US_FDIC_20200630_n8_s400009_10bb0c2713003af3",
+    "n": 8,
+    "participation_gap_bp": 774.7027387293831,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 6.689093723366568e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20250630_n6_s400018_bda1a9b26990eb42",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 4.4529935294690404e-08,
+    "economic_potential_bp": 584.8524165641239,
+    "id": "oracle_US_FDIC_20081231_n6_s400017_c45e5c86be0ae1fd",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 40.43379628856092,
+    "economic_potential_bp": 881.8529511417897,
+    "id": "oracle_US_FDIC_20250630_n10_s400003_150090e8cff84789",
+    "n": 10,
+    "participation_gap_bp": 331.9229829876047,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 7.578382366091319e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n8_s400005_0211eef16ffadc3a",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 8.376022098133262e-08,
+    "economic_potential_bp": 1658.577671036901,
+    "id": "oracle_US_FDIC_20200630_n6_s400013_deaf4545ceb0ec8e",
+    "n": 6,
+    "participation_gap_bp": 1658.577671036901,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 9.884315588237769e-09,
+    "economic_potential_bp": 502.48579853820087,
+    "id": "oracle_US_FDIC_20081231_n6_s400007_8c9df4c03d97364b",
+    "n": 6,
+    "participation_gap_bp": 0.30567043358242785,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 4.6118664442929e-09,
+    "economic_potential_bp": 702.095869207891,
+    "id": "oracle_US_FDIC_20200630_n8_s400008_e4e3436a1cfaea7d",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 0.001973666285959297,
+    "economic_potential_bp": 51.38384095215165,
+    "id": "oracle_US_FDIC_20200630_n6_s400016_530914ded3bd2bb5",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.2600476217983214e-08,
+    "economic_potential_bp": 117.15371866461099,
+    "id": "oracle_US_FDIC_20081231_n6_s400016_eb63aa66c6358711",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 5.150324611236101e-09,
+    "economic_potential_bp": 43.90987347487718,
+    "id": "oracle_US_FDIC_20250630_n8_s400011_ce072a6ecf1193f3",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 7.676081992258332e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n6_s400004_38109e06d7ed6637",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 8.389400285579995e-09,
+    "economic_potential_bp": 392.2852671233545,
+    "id": "oracle_US_FDIC_20250630_n6_s400005_6abd52d3dc708a46",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 5.5710991375690355e-08,
+    "economic_potential_bp": 1925.4680850992347,
+    "id": "oracle_US_FDIC_20200630_n6_s400023_a067e761a9a24808",
+    "n": 6,
+    "participation_gap_bp": 1727.4794116903672,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 4.522493490810575e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20250630_n6_s400012_ae9b90898d55889b",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 224.9345234655882,
+    "economic_potential_bp": 1997.0200430732004,
+    "id": "oracle_US_FDIC_20250630_n6_s400014_d9219f1f026b2d15",
+    "n": 6,
+    "participation_gap_bp": 407.204093946322,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 4.152511667854242e-09,
+    "economic_potential_bp": 794.3766853686071,
+    "id": "oracle_US_FDIC_20250630_n6_s400009_d83d0cce22642114",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.6571188865555087e-08,
+    "economic_potential_bp": 256.66382997216795,
+    "id": "oracle_US_FDIC_20081231_n6_s400021_8d426aeb4fe748e0",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.1712852909795402e-09,
+    "economic_potential_bp": 555.3128506774408,
+    "id": "oracle_US_FDIC_20200630_n6_s400002_9515b171c17d813c",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 30.71446743445283,
+    "economic_potential_bp": 1987.6503693686127,
+    "id": "oracle_US_FDIC_20250630_n8_s400006_d93ca1110977d187",
+    "n": 8,
+    "participation_gap_bp": 1438.2742787022712,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 15.547310841940027,
+    "economic_potential_bp": 404.5172884606635,
+    "id": "oracle_US_FDIC_20200630_n8_s400007_0fdb3bfbe8838953",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 2.647604357974842e-08,
+    "economic_potential_bp": 6.918008458342562,
+    "id": "oracle_US_FDIC_20250630_n6_s400022_c4ac3c884ea37ade",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.01728578717496987,
+    "economic_potential_bp": 144.9377387548223,
+    "id": "oracle_US_FDIC_20081231_n8_s400011_4026354c0c8b4cb4",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 265.21046904466886,
+    "economic_potential_bp": 1117.2346312908815,
+    "id": "oracle_US_FDIC_20200630_n6_s400009_c0d26721c19b84d8",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.767641588656943e-08,
+    "economic_potential_bp": 3.429711039366068,
+    "id": "oracle_US_FDIC_20081231_n6_s400006_3b387eefc6f372bf",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 32.486479322741125,
+    "economic_potential_bp": 1737.5087191366833,
+    "id": "oracle_US_FDIC_20200630_n8_s400001_d87f43390bfb12b9",
+    "n": 8,
+    "participation_gap_bp": 1111.445714153208,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 82.73809104959257,
+    "economic_potential_bp": 1037.845628873791,
+    "id": "oracle_US_FDIC_20200630_n8_s400005_f62dc0a08d99ae89",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 3.2752753620746144,
+    "economic_potential_bp": 365.0567471849059,
+    "id": "oracle_US_FDIC_20200630_n10_s400000_9db3669c03d9b89f",
+    "n": 10,
+    "participation_gap_bp": 0.15403916366174553,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 8.091305403468141e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n6_s400013_d13d8fc69c82f694",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.3655049313499035e-09,
+    "economic_potential_bp": 1122.6198426372446,
+    "id": "oracle_US_FDIC_20200630_n6_s400014_a4cddd2ddf443529",
+    "n": 6,
+    "participation_gap_bp": 498.7934885420802,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 25.448660572093274,
+    "economic_potential_bp": 490.70138680055163,
+    "id": "oracle_US_FDIC_20200630_n10_s400002_9070613ffa9fffb4",
+    "n": 10,
+    "participation_gap_bp": 0.0,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 0.02456706157172306,
+    "economic_potential_bp": 26.20838402089376,
+    "id": "oracle_US_FDIC_20250630_n6_s400010_227a49d875365255",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 104.99019978790096,
+    "economic_potential_bp": 804.5216227755969,
+    "id": "oracle_US_FDIC_20250630_n6_s400003_acfc72872d7abee8",
+    "n": 6,
+    "participation_gap_bp": 380.2997413111829,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.2115863867734333e-08,
+    "economic_potential_bp": 1.286059618011981,
+    "id": "oracle_US_FDIC_20081231_n8_s400006_8e7e3e565bd5356f",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 6.36657393471296e-09,
+    "economic_potential_bp": 11.34530417842672,
+    "id": "oracle_US_FDIC_20250630_n10_s400002_313a4b0d5b775262",
+    "n": 10,
+    "participation_gap_bp": 0.0,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 7.460698725481052e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n6_s400005_0477f0bda5b9991a",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 6.333822355486518e-09,
+    "economic_potential_bp": 223.94201721133823,
+    "id": "oracle_US_FDIC_20081231_n8_s400001_d600b7074439800a",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 7.678302438307583e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n8_s400004_fa435826d15a039e",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 0.002176221925442867,
+    "economic_potential_bp": 416.4828298019391,
+    "id": "oracle_US_FDIC_20200630_n6_s400012_d7ba0433b8124b89",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 6.2727600891321345e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n8_s400002_53ee0a1808a11671",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 1.020433737508597e-09,
+    "economic_potential_bp": 1291.698352749391,
+    "id": "oracle_US_FDIC_20200630_n6_s400015_e3bbd5b4bbd9d194",
+    "n": 6,
+    "participation_gap_bp": 765.8431235035938,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.6187051699034782e-08,
+    "economic_potential_bp": 137.04042636559888,
+    "id": "oracle_US_FDIC_20081231_n6_s400012_bc2bf511b5ffceeb",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.009712144579676618,
+    "economic_potential_bp": 337.37666788202114,
+    "id": "oracle_US_FDIC_20200630_n6_s400008_bad6f1d7811ca19f",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 7.4429351570870494e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n6_s400015_8319c1700c34e44a",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 119.23332096875683,
+    "economic_potential_bp": 1293.254269878783,
+    "id": "oracle_US_FDIC_20250630_n8_s400003_5b81772527b4275f",
+    "n": 8,
+    "participation_gap_bp": 499.6335083979253,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 3.7136960173711486e-10,
+    "economic_potential_bp": 2086.5895244439394,
+    "id": "oracle_US_FDIC_20081231_n6_s400019_3bb90456e449b58a",
+    "n": 6,
+    "participation_gap_bp": 1322.4562150059096,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 7.462919171530302e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n8_s400000_ab3e6af64e5b87a3",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 42.3955442018091,
+    "economic_potential_bp": 585.9945979747858,
+    "id": "oracle_US_FDIC_20200630_n6_s400007_642d2354558ee083",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 4.583000645652646e-09,
+    "economic_potential_bp": 83.05035648212001,
+    "id": "oracle_US_FDIC_20081231_n6_s400014_71a6fc532c45f23d",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 6.3438143627081445e-09,
+    "economic_potential_bp": 575.705474636441,
+    "id": "oracle_US_FDIC_20250630_n8_s400008_3117be161c2366a8",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 1.5638046413357642e-08,
+    "economic_potential_bp": 164.91691441580303,
+    "id": "oracle_US_FDIC_20250630_n6_s400013_f7ad55bf48988260",
+    "n": 6,
+    "participation_gap_bp": 4.6074255521943996e-11,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.9984371753837817,
+    "economic_potential_bp": 365.86724110443726,
+    "id": "oracle_US_FDIC_20200630_n8_s400003_80a712768fc2d813",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 2.0694557179012918e-09,
+    "economic_potential_bp": 596.6303133634984,
+    "id": "oracle_US_FDIC_20200630_n6_s400006_ac4a17b5c3796e48",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.061256797775632865,
+    "economic_potential_bp": 279.0427217485228,
+    "id": "oracle_US_FDIC_20200630_n8_s400006_b9ad615c63462516",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 235.23006808311152,
+    "economic_potential_bp": 813.0676399422831,
+    "id": "oracle_US_FDIC_20200630_n10_s400001_bc76c8d55b054bf6",
+    "n": 10,
+    "participation_gap_bp": 163.51249862848297,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 6.200595592531499e-09,
+    "economic_potential_bp": 308.87397165079267,
+    "id": "oracle_US_FDIC_20081231_n6_s400010_a51c3ab91175f4d8",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 5.78093128922319e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20250630_n6_s400016_44f3df45be3f9681",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 12.835722577607678,
+    "economic_potential_bp": 1172.7564972521047,
+    "id": "oracle_US_FDIC_20200630_n8_s400002_703c166e0603a0f7",
+    "n": 8,
+    "participation_gap_bp": 152.30693394409008,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 1.1386447340555605e-08,
+    "economic_potential_bp": 273.6841609013946,
+    "id": "oracle_US_FDIC_20200630_n8_s400011_2edd2e9b688f704f",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 8.08464406532039e-09,
+    "economic_potential_bp": 487.20909160753223,
+    "id": "oracle_US_FDIC_20081231_n6_s400001_d2a643872f66f55a",
+    "n": 6,
+    "participation_gap_bp": 0.004466951317727563,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 16.11511859172535,
+    "economic_potential_bp": 304.30946363572616,
+    "id": "oracle_US_FDIC_20200630_n8_s400004_9728a62e04f6caaa",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 6.781242234410456e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n6_s400020_5c03cbe92268ccb8",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.0198519275856901,
+    "economic_potential_bp": 337.0193548347522,
+    "id": "oracle_US_FDIC_20081231_n6_s400011_4cdeb96bff2aa50d",
+    "n": 6,
+    "participation_gap_bp": 0.29211231529990833,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 7.4074080202990444e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n6_s400002_19f08910eb891656",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.4178548855647843,
+    "economic_potential_bp": 683.5041600272582,
+    "id": "oracle_US_FDIC_20200630_n6_s400003_38b893ee0f105a7e",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 90.9884452122514,
+    "economic_potential_bp": 1315.0029877419572,
+    "id": "oracle_US_FDIC_20200630_n6_s400001_c14b16b2aedb8422",
+    "n": 6,
+    "participation_gap_bp": 438.1534357234032,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 169.59788162556424,
+    "economic_potential_bp": 1795.0211748377803,
+    "id": "oracle_US_FDIC_20200630_n6_s400019_db24bd6549d4fc21",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 26.79560824060609,
+    "economic_potential_bp": 1102.5128842637757,
+    "id": "oracle_US_FDIC_20250630_n6_s400000_aba1171ea383930b",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.4485525432584847,
+    "economic_potential_bp": 714.1554779859794,
+    "id": "oracle_US_FDIC_20250630_n6_s400007_cdd187172e78bdce",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 9.78328529299688e-09,
+    "economic_potential_bp": 81.7230738061403,
+    "id": "oracle_US_FDIC_20250630_n6_s400023_738cad5282d9d5d4",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.5575288158498068,
+    "economic_potential_bp": 39.49241831484373,
+    "id": "oracle_US_FDIC_20200630_n10_s400003_52d6c802aeb3597d",
+    "n": 10,
+    "participation_gap_bp": 0.0,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 16.788789170267965,
+    "economic_potential_bp": 576.5338971660767,
+    "id": "oracle_US_FDIC_20200630_n6_s400021_6d9c65a6102c4e80",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 7.769340726326845e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n6_s400000_9802b20ba3ba1da7",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 2.0319856908201928e-08,
+    "economic_potential_bp": 320.68797508313986,
+    "id": "oracle_US_FDIC_20250630_n6_s400021_67b9e44822a895ae",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.2863043963307064e-08,
+    "economic_potential_bp": 107.94353338214214,
+    "id": "oracle_US_FDIC_20081231_n6_s400009_3e48ecdb134eb047",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.6626144905274032e-08,
+    "economic_potential_bp": 1474.4265080850967,
+    "id": "oracle_US_FDIC_20250630_n6_s400019_b620ddc41b4ff22c",
+    "n": 6,
+    "participation_gap_bp": 1053.2008420809946,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 41.42645808244751,
+    "economic_potential_bp": 1005.5847318072365,
+    "id": "oracle_US_FDIC_20200630_n6_s400005_6ce49ffe85bb7e89",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 381.5920227526845,
+    "economic_potential_bp": 1212.2622178953707,
+    "id": "oracle_US_FDIC_20250630_n6_s400008_3582e3bdf8ae9b0b",
+    "n": 6,
+    "participation_gap_bp": 20.988434796236078,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 282.39363541102597,
+    "economic_potential_bp": 2800.2651985584066,
+    "id": "oracle_US_FDIC_20081231_n6_s400008_c167e1526e6b7ee3",
+    "n": 6,
+    "participation_gap_bp": 1610.7619542347431,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.01683007519293067,
+    "economic_potential_bp": 308.9303406923616,
+    "id": "oracle_US_FDIC_20250630_n8_s400007_083bbff1f327a24e",
+    "n": 8,
+    "participation_gap_bp": 0.008751207140056394,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 7.058797990566745e-09,
+    "economic_potential_bp": 74.2273699757412,
+    "id": "oracle_US_FDIC_20250630_n6_s400015_5f432047aae1beaa",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.03532415886631224,
+    "economic_potential_bp": 397.3135903918856,
+    "id": "oracle_US_FDIC_20200630_n8_s400010_115b9fc210e7fb22",
+    "n": 8,
+    "participation_gap_bp": 0.004025284188191591,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 8.600897771771088e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n10_s400002_6de67622634ad026",
+    "n": 10,
+    "participation_gap_bp": 0.0,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 6.8611782921834674e-09,
+    "economic_potential_bp": 26.576214897051642,
+    "id": "oracle_US_FDIC_20250630_n8_s400002_afe3088a21707da5",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 3.5627056860221273e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20200630_n6_s400022_ad5e74af7a1c0504",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 151.92764667340597,
+    "economic_potential_bp": 506.2734342686388,
+    "id": "oracle_US_FDIC_20200630_n6_s400004_c7ae6a7892927bd6",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 4.257150187925163e-09,
+    "economic_potential_bp": 14.337156523768769,
+    "id": "oracle_US_FDIC_20250630_n8_s400010_0b7cf25ae11e8d3f",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 1.038619033839061,
+    "economic_potential_bp": 828.7749903754982,
+    "id": "oracle_US_FDIC_20200630_n6_s400010_9132efdc3690e9c2",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 5.308531392245186e-09,
+    "economic_potential_bp": 39.02571313564363,
+    "id": "oracle_US_FDIC_20081231_n6_s400003_67b0983818bede0a",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.08823729995222074,
+    "economic_potential_bp": 595.2422125667595,
+    "id": "oracle_US_FDIC_20081231_n6_s400018_0d6d12b80d21f2bc",
+    "n": 6,
+    "participation_gap_bp": 0.0837331037190081,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 3.1924463073096376e-09,
+    "economic_potential_bp": 3662.1013590854336,
+    "id": "oracle_US_FDIC_20250630_n6_s400006_65da0bbecfac4ff0",
+    "n": 6,
+    "participation_gap_bp": 3481.8422076791903,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 3.4311442576040463e-09,
+    "economic_potential_bp": 226.2607069320466,
+    "id": "oracle_US_FDIC_20081231_n8_s400007_04f3344362cb6342",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 6.1028959663644855e-09,
+    "economic_potential_bp": 26.127456215118137,
+    "id": "oracle_US_FDIC_20081231_n8_s400003_3a48b58bd64b25c8",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 7.438494264988549e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n6_s400022_cc708e8ca7852f52",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 9.418021917895203e-09,
+    "economic_potential_bp": 58.114440674552625,
+    "id": "oracle_US_FDIC_20250630_n6_s400002_3d20fe5e1092d1bd",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 6.440958877362846e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20250630_n6_s400001_5d8b67901182107f",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 4.73232564246473e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20250630_n6_s400017_dec0062d1b06b31f",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 4.34485780687055e-09,
+    "economic_potential_bp": 145.50955800949507,
+    "id": "oracle_US_FDIC_20250630_n6_s400004_fcc4b10782d21001",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 8.628653347386717e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20081231_n10_s400000_e64cee98a6a60e8e",
+    "n": 10,
+    "participation_gap_bp": 0.0,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 4.823363930483993e-09,
+    "economic_potential_bp": 116.3521383615973,
+    "id": "oracle_US_FDIC_20200630_n6_s400017_1e7c5200ef0ea6a4",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 8.102407633714392e-09,
+    "economic_potential_bp": 7.736242340539157,
+    "id": "oracle_US_FDIC_20081231_n10_s400003_3c53754fff6c959f",
+    "n": 10,
+    "participation_gap_bp": 0.0,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 6.059597268404104e-09,
+    "economic_potential_bp": 56.07473953592512,
+    "id": "oracle_US_FDIC_20250630_n8_s400004_22620abe9d37ee6e",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 206.37883481968933,
+    "economic_potential_bp": 1754.1749872333512,
+    "id": "oracle_US_FDIC_20081231_n8_s400008_e78711a0be16c7ba",
+    "n": 8,
+    "participation_gap_bp": 1245.76482552471,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 1.0151879337172431e-08,
+    "economic_potential_bp": 48.346615710247455,
+    "id": "oracle_US_FDIC_20081231_n8_s400009_fc921864d2b9377b",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 1.7413293029733268e-08,
+    "economic_potential_bp": 2181.2160554933866,
+    "id": "oracle_US_FDIC_20200630_n6_s400000_fc49e192170cfe0a",
+    "n": 6,
+    "participation_gap_bp": 1352.1400488423046,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 1.4261072093740834,
+    "economic_potential_bp": 77.70597106527222,
+    "id": "oracle_US_FDIC_20250630_n10_s400000_6aa6a065bd2d53e1",
+    "n": 10,
+    "participation_gap_bp": 0.0,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 6.646905248430812e-09,
+    "economic_potential_bp": 159.50424786903338,
+    "id": "oracle_US_FDIC_20081231_n8_s400010_d5cc617601c58414",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 6.463718449367661e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20250630_n8_s400001_c01f0d743ba8d63a",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 1.4590550989623807e-08,
+    "economic_potential_bp": 126.35866310924393,
+    "id": "oracle_US_FDIC_20081231_n6_s400023_b2e2e2a5b492d231",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.9098940874513461,
+    "economic_potential_bp": 374.89759539782506,
+    "id": "oracle_US_FDIC_20250630_n8_s400009_faffcdef3cd1fca8",
+    "n": 8,
+    "participation_gap_bp": 0.0923807139199817,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 0.007815023099211338,
+    "economic_potential_bp": 624.1654570809591,
+    "id": "oracle_US_FDIC_20250630_n8_s400000_be2cf1afe0df5e16",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 284.593706757752,
+    "economic_potential_bp": 1125.0529290153588,
+    "id": "oracle_US_FDIC_20200630_n8_s400000_ba4a8d01f6b10008",
+    "n": 8,
+    "participation_gap_bp": 0.293845255237013,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 0.005109049643348129,
+    "economic_potential_bp": 91.10679460204607,
+    "id": "oracle_US_FDIC_20081231_n10_s400001_3cc2c434cb51313a",
+    "n": 10,
+    "participation_gap_bp": 0.00039656562034195986,
+    "partitions": 99146
+  },
+  {
+    "dense_bound_search_gap_bp": 52.29631195804621,
+    "economic_potential_bp": 788.8675043101939,
+    "id": "oracle_US_FDIC_20200630_n6_s400020_4206dc0ad744d45a",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 8.656408923002346e-09,
+    "economic_potential_bp": 152.4246784221761,
+    "id": "oracle_US_FDIC_20250630_n8_s400005_aa53bdf259ba489d",
+    "n": 8,
+    "participation_gap_bp": 0.0,
+    "partitions": 3795
+  },
+  {
+    "dense_bound_search_gap_bp": 10.264525228532161,
+    "economic_potential_bp": 1682.347897163409,
+    "id": "oracle_US_FDIC_20200630_n6_s400018_96f500dcdae5a732",
+    "n": 6,
+    "participation_gap_bp": 632.2559109284712,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.3318174837696475,
+    "economic_potential_bp": 585.3809442514352,
+    "id": "oracle_US_FDIC_20200630_n6_s400011_b985f9a785bd6553",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 6.1317617650047396e-09,
+    "economic_potential_bp": 74.92881522428718,
+    "id": "oracle_US_FDIC_20250630_n6_s400011_3eff4756f07a7d38",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 0.296326928238555,
+    "economic_potential_bp": 462.28679916663464,
+    "id": "oracle_US_FDIC_20250630_n6_s400020_6ca699ba9db92bbc",
+    "n": 6,
+    "participation_gap_bp": 0.0,
+    "partitions": 196
+  },
+  {
+    "dense_bound_search_gap_bp": 7.125411372044255e-09,
+    "economic_potential_bp": 0.0,
+    "id": "oracle_US_FDIC_20250630_n10_s400001_29f65eeca942ee9a",
+    "n": 10,
+    "participation_gap_bp": 0.0,
+    "partitions": 99146
+  }
+]

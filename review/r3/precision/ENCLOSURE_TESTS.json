@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "independent_exact_active_set_comparisons": 80,
+  "networks": 8,
+  "scenario_counts": 3,
+  "precisions_bits": [
+    256,
+    384
+  ],
+  "contraction_regimes": [
+    0,
+    0.02,
+    0.7,
+    0.95
+  ],
+  "wall_seconds": 0.03314519999980803,
+  "scope": "Enclosure implementation tested against independently enumerated rational clearing solutions; not proof of all application inputs"
+}

@@ -1,0 +1,23 @@
+test_budget_and_strategy (test_core.Core.test_budget_and_strategy) ... ok
+test_clearing_fixed_point (test_core.Core.test_clearing_fixed_point) ... ok
+test_compensation_accumulated_infeasibility (test_core.Core.test_compensation_accumulated_infeasibility) ... ok
+test_compensation_mixed_scale_properties (test_core.Core.test_compensation_mixed_scale_properties) ... ok
+test_compensation_near_boundary_and_no_cap (test_core.Core.test_compensation_near_boundary_and_no_cap) ... ok
+test_compensation_waterfill_knot_and_many_coalitions (test_core.Core.test_compensation_waterfill_knot_and_many_coalitions) ... ok
+test_data_fail_closed (test_core.Core.test_data_fail_closed) ... ok
+test_data_schema (test_core.Core.test_data_schema) ... ok
+FDIC_LOCAL_PASS 2025-06-30 2 / 2
+test_frozen_fdic_and_wrong_date (test_core.Core.test_frozen_fdic_and_wrong_date) ... ok
+test_frozen_fdic_hash_missing_and_duplicate (test_core.Core.test_frozen_fdic_hash_missing_and_duplicate) ... ok
+test_oracle_and_conservation (test_core.Core.test_oracle_and_conservation) ... ok
+test_partition_counts (test_core.Core.test_partition_counts) ... ok
+test_plan_and_coverage (test_core.Core.test_plan_and_coverage) ... ok
+test_positive_negative_economic_controls (test_core.Core.test_positive_negative_economic_controls) ... ok
+test_shock_holdout_and_common_structure (test_core.Core.test_shock_holdout_and_common_structure) ... ok
+test_exact_same_universe (test_v6.V6.test_exact_same_universe) ... ok
+test_robust_and_strategy (test_v6.V6.test_robust_and_strategy) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.391s
+
+OK

@@ -1,0 +1,29 @@
+{
+  "mode": "full",
+  "spec_sha256": "c755be0c907f619847df1a92e1ed1d9bb674fd32c4579c9de5692a8faf388434",
+  "pilot_spec_sha256": "de0564b06fe4985042c619419283212b5a932950988eb59cbf219eecb4cc2356",
+  "config_sha256": "800903e6a2e5c75e901d8216b90716349c36a035b9f6e6ec657575c3cf201ed2",
+  "panel_sha256": "cc919446605a0ad7a434e9527b350a47f05ee79f68c79ffb2fd98c53fc27d923",
+  "sources": {
+    "experiment/verify.py": "1a8c71471dd808f7793fea0d2b59bedc2991f66908d4d8fbd9a9b6e23f15699a",
+    "experiment/run.py": "7414e34b0fc7a19965d63c0f7ab5e802995a4a6c919cf07af24758daa262896b",
+    "experiment/compare.py": "c77601ea987286f151a1e389450903c5050ace4f0c2862e40e5bfb3f632ababb",
+    "experiment/information_audit.py": "41a26804ba52d436326bc9b4503b66ba0060ef41b2ac752bf8db17b062f4719d",
+    "experiment/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiment/pilot.py": "9264c0e05afcacd096a0ade6c968b33076b086ce4f6efc5c0756f184c9f27ba7",
+    "experiment/boundary_audit.py": "5e35074ee9292f7bf6e8fd2cc08ce34538a973222b56db9fdf04f0ba29e7161f",
+    "experiment/preflight.py": "25eaa77ef7fbd99d7a86e7bb88fd4f6faf180990ecc8670f39d384772072ca55",
+    "rabita/model.py": "7862c7c508b0adc67ae15ce92051cd80e8966956624a6b5b026526ea9d1b00f7",
+    "rabita/v6model.py": "bbf78ca4ed91837ebb2d72d58aac070db54d6bca56e3084adfa4e1cf535451d3",
+    "rabita/util.py": "ee309cf5230208f9a1183b093d89e9a961de11d57313db1a6fa0da4dad620b43",
+    "rabita/pipeline.py": "42c552b0ebfa271e0f61dbddc67ce3f776f854cef2dc740460a69489325e0dae",
+    "rabita/plan.py": "aa6171bcdd80400023975bede0fe8cd1ab514fd3000f821a3c2a8ca8b47add38",
+    "rabita/v6data.py": "be62880e35ef57995bc331f51a64756a89bbb189f205f78ac307c4b238555437",
+    "rabita/data.py": "19ef91ae5c60ca754b1cef0f3e504043e97f6890c06ac90ba3037098e55614a0",
+    "rabita/__init__.py": "28f4b77e262431416baa76462817122f6fdeb17a27c674aff2f5417706f11204",
+    "rabita/figures.py": "5486cd5a5f35f1b974ca7172a5ba776895d930d883640053dd71302ea71b419b",
+    "rabita/stats.py": "bcb00a8fafbf5b69c167dc8d7515db723e7e76596bda12a10e361b9dab084df9",
+    "rabita/v6pipeline.py": "44306026cdac6bfaee4304f20bad4e85b75dcfddde8f18705208c7d6383266f1",
+    "rabita/numerics.py": "416c45b308a60be1c6d638829d150d084dc5e88fc17411d85515d4d32964b6be"
+  }
+}

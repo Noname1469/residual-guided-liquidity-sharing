@@ -24,11 +24,11 @@ Bank balance sheets supply inputs for simulated obligations and shocks. The resu
 | Component | Purpose |
 | --- | --- |
 | [R2 implementation](revisions/r2/) | Four search rules, tests, configuration and a frozen bank panel. |
-| [R2 records](results/r2/) | 384 diagnostic runs and 1,536 timing runs. The [compressed records](results/r2/full_r2_records.zip) include per-result checksums. |
+| [R2 records](results/r2/) | 384 diagnostic runs and 1,536 timing runs. Download [noise 0](results/r2/r2_noise_000.zip) and [noise 0.15](results/r2/r2_noise_015.zip) for the full set of records and checksums. |
 | [Numerical checks](review/r3/precision/) | Certificates for 109 selected decisions in 48 cases at 256 and 384 bits. These checks cover selected states only. |
 | [Earlier v6 implementation](rabita/) and [results](results/) | A separate experiment with 8,004 cases and 33,880 method records. The root configuration and tests belong to v6. |
 
-R2 and v6 are experiment identifiers. The v6 statistics are separate from the four-method comparison. The input archive hashes in historical reports refer to the original run archives. The [shared manifest](results/r2/SHARED_MANIFEST.json) identifies the change to machine-specific library paths in the distributed R2 records.
+R2 and v6 are experiment identifiers. The v6 statistics are separate from the four-method comparison. The input archive hashes in historical reports refer to the original run archives. The two ZIP files group records by reporting noise. The first also contains the six run-level files. Together they preserve all 3,846 original shared files byte for byte. The [shared manifest](results/r2/SHARED_MANIFEST.json) identifies the change to machine-specific library paths in the distributed R2 records.
 
 ## Verify the download
 
@@ -58,10 +58,11 @@ The first numerical check compares the implementation against 80 exact-rational 
 
 ### Replay the selected decisions
 
-In another fresh working copy, extract the archive so the result JSON files are directly inside `results/r2/full_r2_NEW/`. The following commands preserve the supplied certificates in a separate directory and prevent the replay from reusing cached decisions. Run them once in a fresh copy.
+In another fresh working copy, extract both archives to the same folder so the result JSON files are directly inside `results/r2/full_r2_NEW/`. The following commands preserve the supplied certificates in a separate directory and prevent the replay from reusing cached decisions. Run them once in a fresh copy.
 
 ```sh
-python -m zipfile -e results/r2/full_r2_records.zip results/r2
+python -m zipfile -e results/r2/r2_noise_000.zip results/r2
+python -m zipfile -e results/r2/r2_noise_015.zip results/r2
 python -c "from pathlib import Path; import shutil; p=Path('review/r3/precision'); old=p.rename(p.with_name('precision_saved')); p.mkdir(); shutil.copy2(old/'SELECTION.json',p)"
 python analysis/full_r2_precision.py --all
 python analysis/precision_supplement.py

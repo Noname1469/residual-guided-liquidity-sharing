@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "stored_bound_predicate_checks": 654,
+  "improvement_checks": 218,
+  "differential_events_by_incumbent_stage": {
+    "after_commitment": 89
+  },
+  "issues": [],
+  "fixed_comp_slack_intervals_crossing_zero": [],
+  "scope": "Same 109 selected states; does not certify every candidate ranking or data construction."
+}

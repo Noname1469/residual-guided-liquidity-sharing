@@ -1,0 +1,18 @@
+{
+  "version":"review-r2-20261203-pilot",
+  "purpose":"Engineering pilot; not performance inference or confirmation",
+  "date":"2008-12-31",
+  "sizes":[100,250],
+  "noise_levels":[0.0,0.15,0.35],
+  "seed":8420000,
+  "train_shocks":32,
+  "test_shocks":64,
+  "attempt_budget_by_size":{"100":100,"250":200},
+  "workers":1,
+  "wall_limit_seconds":900,
+  "address_space_gib":4,
+  "minimum_available_memory_gib":5,
+  "minimum_free_disk_gib":5,
+  "expected_searches":120,
+  "stop_on":"Any false pruning, bound violation beyond guard, decision mismatch, resource limit or invalid artifact"
+}

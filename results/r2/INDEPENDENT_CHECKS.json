@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "scope": "Independent archive, coverage, saved decision/event and statistic audit; no full numerical rerun",
+  "errors": [],
+  "archive_sha256": "de603d813691006db1c264477fa39afca180451c4f5fbc25ff6654f25cd8b4cd",
+  "cases": 96,
+  "results": 1920,
+  "verified_receipts": 1920,
+  "timing_rows": 1536,
+  "diagnostic_searches": 384,
+  "source_hashes": {
+    "experiment/verify.py": true,
+    "experiment/run.py": true,
+    "experiment/compare.py": true,
+    "experiment/information_audit.py": true,
+    "experiment/__init__.py": true,
+    "experiment/pilot.py": true,
+    "experiment/boundary_audit.py": true,
+    "experiment/preflight.py": true,
+    "rabita/model.py": true,
+    "rabita/v6model.py": true,
+    "rabita/util.py": true,
+    "rabita/pipeline.py": true,
+    "rabita/plan.py": true,
+    "rabita/v6data.py": true,
+    "rabita/data.py": true,
+    "rabita/__init__.py": true,
+    "rabita/figures.py": true,
+    "rabita/stats.py": true,
+    "rabita/v6pipeline.py": true,
+    "rabita/numerics.py": true
+  },
+  "elapsed_wall_seconds": 131562.46872365894,
+  "max_decision_differences": {
+    "train_objective": 0.0,
+    "heldout_objective": 0.0,
+    "comp": 0.0,
+    "trace_objective": 0.0
+  },
+  "diagnostic_events": {
+    "capped": 122460,
+    "residual": 122460,
+    "transfer": 122460,
+    "warm": 122460
+  },
+  "pruned_diagnostic_events": {
+    "capped": 42287,
+    "residual": 42287,
+    "transfer": 42198,
+    "warm": 0
+  },
+  "false_prunes_from_saved_gains": {},
+  "max_bound_violation": {
+    "capped": -3.706370091984905e-12,
+    "residual": -3.706403434192794e-12,
+    "transfer": -3.706370091984905e-12
+  },
+  "min_pruning_margin": {
+    "capped": 2.5306512672726596e-11,
+    "residual": 2.530650832236538e-11,
+    "transfer": 2.5306512672726596e-11
+  },
+  "residual_transfer_comparison": {
+    "residual_transfer_decisions": 89,
+    "residual_transfer_case_counts": 43
+  },
+  "residual_minus_transfer_bound_range": [
+    -0.0006006252335828254,
+    1.3674499900473425e-16
+  ],
+  "scientific_ready": false
+}

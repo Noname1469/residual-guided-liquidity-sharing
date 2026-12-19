@@ -1,0 +1,4279 @@
+{
+  "differential_events": 89,
+  "unique_decisions": 109,
+  "cases": 48,
+  "policy": "All 89 differences; five closest pruning margins on each side per method; five closest improvement margins and member slacks; deduplicate by case and attempt. Post-hoc diagnostic selection, not prevalence estimation.",
+  "jobs": [
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2008-12-31",
+        "n": 1000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20081231_n1000_s8300002_1992e0540af98444"
+      },
+      "attempt": 484,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2008-12-31",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20081231_n1000_s8300003_eab2ce6073f640fa"
+      },
+      "attempt": 533,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2008-12-31",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20081231_n1000_s8300003_f25392eff27a93fd"
+      },
+      "attempt": 218,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2008-12-31",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20081231_n1000_s8300003_f25392eff27a93fd"
+      },
+      "attempt": 558,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2008-12-31",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20081231_n2000_s8300003_9cf85bb3c09cd5b0"
+      },
+      "attempt": 868,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2008-12-31",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20081231_n2000_s8300003_9cf85bb3c09cd5b0"
+      },
+      "attempt": 899,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2008-12-31",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20081231_n2000_s8300003_9cf85bb3c09cd5b0"
+      },
+      "attempt": 931,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2008-12-31",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20081231_n2000_s8300003_c8944374a1423e16"
+      },
+      "attempt": 365,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2008-12-31",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20081231_n2000_s8300003_c8944374a1423e16"
+      },
+      "attempt": 366,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2008-12-31",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20081231_n2000_s8300003_c8944374a1423e16"
+      },
+      "attempt": 418,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300000_642a7aebf78d879f"
+      },
+      "attempt": 633,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300000_642a7aebf78d879f"
+      },
+      "attempt": 1078,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300000_642a7aebf78d879f"
+      },
+      "attempt": 1110,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300000_642a7aebf78d879f"
+      },
+      "attempt": 1273,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300000_642a7aebf78d879f"
+      },
+      "attempt": 1350,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300000_741e4290b5a2788e"
+      },
+      "attempt": 621,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300000_741e4290b5a2788e"
+      },
+      "attempt": 685,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300000_741e4290b5a2788e"
+      },
+      "attempt": 781,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300001_c5271e4c4f753184"
+      },
+      "attempt": 1220,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300002_e4361cedc6444ae3"
+      },
+      "attempt": 340,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300002_e4361cedc6444ae3"
+      },
+      "attempt": 576,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300002_f8acaaca2c5005ce"
+      },
+      "attempt": 969,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300003_b5c5b30629fa72a8"
+      },
+      "attempt": 1321,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300003_c5d32fd6ae6660e8"
+      },
+      "attempt": 934,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300003_c5d32fd6ae6660e8"
+      },
+      "attempt": 1127,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300004,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300004_fb6f6f6f6576c4e1"
+      },
+      "attempt": 1060,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300005_1fb5c33c77d18bfe"
+      },
+      "attempt": 346,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300005_1fb5c33c77d18bfe"
+      },
+      "attempt": 1367,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300005_1fb5c33c77d18bfe"
+      },
+      "attempt": 1464,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300005_b5be11b5865509ce"
+      },
+      "attempt": 397,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300005_b5be11b5865509ce"
+      },
+      "attempt": 401,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300005_b5be11b5865509ce"
+      },
+      "attempt": 1323,
+      "selection": [
+        "five_closest_capped_pruning_boundary_rejected_False",
+        "five_closest_residual_pruning_boundary_rejected_False",
+        "five_closest_transfer_pruning_boundary_rejected_False"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300005_b5be11b5865509ce"
+      },
+      "attempt": 1389,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300006_735ef6054f379623"
+      },
+      "attempt": 767,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300006_8d6d3d586cc5255c"
+      },
+      "attempt": 1047,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 1000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n1000_s8300007_e319c29e8f5a92f7"
+      },
+      "attempt": 1556,
+      "selection": [
+        "all_residual_transfer_differences",
+        "five_closest_transfer_pruning_boundary_rejected_False"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300001_823205c008e7ca12"
+      },
+      "attempt": 1810,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300002_2a3889c5039d980a"
+      },
+      "attempt": 1866,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300002_2a3889c5039d980a"
+      },
+      "attempt": 1913,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300002_512379c2a85e542a"
+      },
+      "attempt": 1650,
+      "selection": [
+        "all_residual_transfer_differences",
+        "five_closest_transfer_pruning_boundary_rejected_False"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300002_512379c2a85e542a"
+      },
+      "attempt": 1809,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300003_982f1b7802da388f"
+      },
+      "attempt": 194,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300003_982f1b7802da388f"
+      },
+      "attempt": 322,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300003_982f1b7802da388f"
+      },
+      "attempt": 413,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300004,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300004_ab411d3adcc8c127"
+      },
+      "attempt": 339,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300004,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300004_ab411d3adcc8c127"
+      },
+      "attempt": 436,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300004,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300004_ab411d3adcc8c127"
+      },
+      "attempt": 1809,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300005_27587426281a73c2"
+      },
+      "attempt": 1515,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300005_27587426281a73c2"
+      },
+      "attempt": 1547,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300005_a7fbb57f5c6e229f"
+      },
+      "attempt": 1573,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300006_8b2f462adea5fc7e"
+      },
+      "attempt": 526,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300006_8b2f462adea5fc7e"
+      },
+      "attempt": 884,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300006_8b2f462adea5fc7e"
+      },
+      "attempt": 1108,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300006_8b2f462adea5fc7e"
+      },
+      "attempt": 1366,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300006_f21f27fa2d271430"
+      },
+      "attempt": 187,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300006_f21f27fa2d271430"
+      },
+      "attempt": 540,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300006_f21f27fa2d271430"
+      },
+      "attempt": 757,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300006_f21f27fa2d271430"
+      },
+      "attempt": 1791,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300007_450ffb374554413e"
+      },
+      "attempt": 551,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300007_450ffb374554413e"
+      },
+      "attempt": 1367,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300007_beb466ca4975df3e"
+      },
+      "attempt": 1905,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2020-06-30",
+        "n": 2000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20200630_n2000_s8300007_beb466ca4975df3e"
+      },
+      "attempt": 2086,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300001_b4974657d9390a6b"
+      },
+      "attempt": 741,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300001_b4974657d9390a6b"
+      },
+      "attempt": 889,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300001_b4974657d9390a6b"
+      },
+      "attempt": 999,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300001_b4974657d9390a6b"
+      },
+      "attempt": 1140,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300001_f2ebf8920b8e542b"
+      },
+      "attempt": 484,
+      "selection": [
+        "five_closest_capped_pruning_boundary_rejected_True",
+        "five_closest_residual_pruning_boundary_rejected_True",
+        "five_closest_transfer_pruning_boundary_rejected_True"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300001_f2ebf8920b8e542b"
+      },
+      "attempt": 613,
+      "selection": [
+        "five_closest_capped_pruning_boundary_rejected_False",
+        "five_closest_residual_pruning_boundary_rejected_False",
+        "five_closest_transfer_pruning_boundary_rejected_False"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300001_f2ebf8920b8e542b"
+      },
+      "attempt": 1072,
+      "selection": [
+        "five_closest_capped_pruning_boundary_rejected_False",
+        "five_closest_residual_pruning_boundary_rejected_False"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300002_017e1ec212b00b76"
+      },
+      "attempt": 712,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300002_017e1ec212b00b76"
+      },
+      "attempt": 830,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300002_017e1ec212b00b76"
+      },
+      "attempt": 1009,
+      "selection": [
+        "all_residual_transfer_differences",
+        "five_closest_capped_pruning_boundary_rejected_True",
+        "five_closest_residual_pruning_boundary_rejected_True"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300002_ba2f1e2d6ff5db04"
+      },
+      "attempt": 1020,
+      "selection": [
+        "five_closest_transfer_pruning_boundary_rejected_True"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300003_e1baab56200d9b2f"
+      },
+      "attempt": 594,
+      "selection": [
+        "five_closest_member_slack"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300003_e1baab56200d9b2f"
+      },
+      "attempt": 611,
+      "selection": [
+        "five_closest_member_slack"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300003_e1baab56200d9b2f"
+      },
+      "attempt": 620,
+      "selection": [
+        "five_closest_member_slack"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300003_e1baab56200d9b2f"
+      },
+      "attempt": 628,
+      "selection": [
+        "five_closest_member_slack"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300003_e1baab56200d9b2f"
+      },
+      "attempt": 636,
+      "selection": [
+        "five_closest_member_slack"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300003_e1baab56200d9b2f"
+      },
+      "attempt": 1106,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300004,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300004_f2d9b296f1cf370e"
+      },
+      "attempt": 820,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300005_dc63a51069e24d64"
+      },
+      "attempt": 924,
+      "selection": [
+        "five_closest_transfer_pruning_boundary_rejected_True"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300005_dc63a51069e24d64"
+      },
+      "attempt": 979,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300005_f77cb42fec0bd9f6"
+      },
+      "attempt": 852,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300005_f77cb42fec0bd9f6"
+      },
+      "attempt": 917,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 1000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 4000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n1000_s8300005_f77cb42fec0bd9f6"
+      },
+      "attempt": 949,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300000_64ab4a93e1a8e3b6"
+      },
+      "attempt": 1315,
+      "selection": [
+        "five_closest_improvement_threshold"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300000_64ab4a93e1a8e3b6"
+      },
+      "attempt": 1317,
+      "selection": [
+        "five_closest_improvement_threshold"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300000_64ab4a93e1a8e3b6"
+      },
+      "attempt": 1333,
+      "selection": [
+        "five_closest_improvement_threshold"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300000_64ab4a93e1a8e3b6"
+      },
+      "attempt": 1336,
+      "selection": [
+        "five_closest_improvement_threshold"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300000_64ab4a93e1a8e3b6"
+      },
+      "attempt": 1700,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300000,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300000_f3c231e3e6a79526"
+      },
+      "attempt": 1323,
+      "selection": [
+        "five_closest_improvement_threshold"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300001_1f05e524030a84d2"
+      },
+      "attempt": 1295,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300001,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300001_4f4c8e01ae3a8e13"
+      },
+      "attempt": 594,
+      "selection": [
+        "five_closest_capped_pruning_boundary_rejected_True",
+        "five_closest_residual_pruning_boundary_rejected_True",
+        "five_closest_transfer_pruning_boundary_rejected_True"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300002_a305eeed2c51958b"
+      },
+      "attempt": 1383,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300002,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300002_a305eeed2c51958b"
+      },
+      "attempt": 1483,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300003_0fd076287ff927f4"
+      },
+      "attempt": 936,
+      "selection": [
+        "five_closest_capped_pruning_boundary_rejected_True",
+        "five_closest_residual_pruning_boundary_rejected_True",
+        "five_closest_transfer_pruning_boundary_rejected_True"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300003,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300003_0fd076287ff927f4"
+      },
+      "attempt": 1463,
+      "selection": [
+        "five_closest_capped_pruning_boundary_rejected_False",
+        "five_closest_residual_pruning_boundary_rejected_False"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300004,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300004_df2087d6f41d0050"
+      },
+      "attempt": 1271,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300004,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300004_df2087d6f41d0050"
+      },
+      "attempt": 1273,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300005_8e99bf0ef7121403"
+      },
+      "attempt": 280,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300005,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300005_8e99bf0ef7121403"
+      },
+      "attempt": 599,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300006_10f907ba284d73e6"
+      },
+      "attempt": 1261,
+      "selection": [
+        "all_residual_transfer_differences",
+        "five_closest_capped_pruning_boundary_rejected_True",
+        "five_closest_residual_pruning_boundary_rejected_True"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300006,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300006_10f907ba284d73e6"
+      },
+      "attempt": 1419,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300007_3e080d03b3c49100"
+      },
+      "attempt": 720,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.0,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300007_3e080d03b3c49100"
+      },
+      "attempt": 1296,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300007_ffe273845a47aeba"
+      },
+      "attempt": 584,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300007_ffe273845a47aeba"
+      },
+      "attempt": 721,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300007_ffe273845a47aeba"
+      },
+      "attempt": 849,
+      "selection": [
+        "all_residual_transfer_differences"
+      ]
+    },
+    {
+      "case": {
+        "topology": "modular",
+        "degree": 8,
+        "interbank": 0.020161871576901007,
+        "due": 0.14,
+        "reserve": 0.7,
+        "mobilization": 0.045,
+        "severity": 0.08,
+        "rho": 0.25,
+        "fee": 0.002,
+        "distress": 2.0,
+        "comp_cap": 0.25,
+        "transfer_cap": 0.6,
+        "neighbors": 2,
+        "cap": 4,
+        "noise": 0.15,
+        "settlement": "nash",
+        "region": "US_FDIC",
+        "date": "2025-06-30",
+        "n": 2000,
+        "seed": 8300007,
+        "branch": "r2_full",
+        "train": 128,
+        "test": 1024,
+        "budget": 8000,
+        "methods": [
+          "warm",
+          "transfer",
+          "capped",
+          "residual"
+        ],
+        "id": "r2_full_US_FDIC_20250630_n2000_s8300007_ffe273845a47aeba"
+      },
+      "attempt": 1373,
+      "selection": [
+        "five_closest_capped_pruning_boundary_rejected_False",
+        "five_closest_residual_pruning_boundary_rejected_False",
+        "five_closest_transfer_pruning_boundary_rejected_False"
+      ]
+    }
+  ]
+}

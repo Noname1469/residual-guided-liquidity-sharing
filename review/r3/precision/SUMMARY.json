@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "pruning_status": "PASS",
+  "selected_decisions": 109,
+  "differential_decisions": 89,
+  "cases": 48,
+  "precisions_bits": [
+    256,
+    384
+  ],
+  "predicate_checks": 654,
+  "rejected_objective_checks": 410,
+  "max_gain_float_error_upper": 1.001580813283228e-16,
+  "max_gain_interval_width": 9.219104167784509e-27,
+  "issues": [],
+  "ir_issues": [],
+  "accepted_negative_fixed_comp_slacks": [],
+  "scope": "Selected decision certificates; not global numerical or policy validation"
+}

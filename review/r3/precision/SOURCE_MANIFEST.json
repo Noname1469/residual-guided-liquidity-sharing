@@ -1,0 +1,125 @@
+{
+  "files": [
+    {
+      "path": "work/revision_r2/analysis/reproduce_figures.py",
+      "sha256": "2dd04f79a9ca1e19153f8c78338397b16598aab947c8fe58ba99e077d6269097"
+    },
+    {
+      "path": "work/revision_r2/experiment/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "work/revision_r2/experiment/boundary_audit.py",
+      "sha256": "5e35074ee9292f7bf6e8fd2cc08ce34538a973222b56db9fdf04f0ba29e7161f"
+    },
+    {
+      "path": "work/revision_r2/experiment/compare.py",
+      "sha256": "c77601ea987286f151a1e389450903c5050ace4f0c2862e40e5bfb3f632ababb"
+    },
+    {
+      "path": "work/revision_r2/experiment/information_audit.py",
+      "sha256": "41a26804ba52d436326bc9b4503b66ba0060ef41b2ac752bf8db17b062f4719d"
+    },
+    {
+      "path": "work/revision_r2/experiment/pilot.py",
+      "sha256": "9264c0e05afcacd096a0ade6c968b33076b086ce4f6efc5c0756f184c9f27ba7"
+    },
+    {
+      "path": "work/revision_r2/experiment/preflight.py",
+      "sha256": "25eaa77ef7fbd99d7a86e7bb88fd4f6faf180990ecc8670f39d384772072ca55"
+    },
+    {
+      "path": "work/revision_r2/experiment/run.py",
+      "sha256": "7414e34b0fc7a19965d63c0f7ab5e802995a4a6c919cf07af24758daa262896b"
+    },
+    {
+      "path": "work/revision_r2/experiment/verify.py",
+      "sha256": "1a8c71471dd808f7793fea0d2b59bedc2991f66908d4d8fbd9a9b6e23f15699a"
+    },
+    {
+      "path": "work/revision_r2/rabita/__init__.py",
+      "sha256": "28f4b77e262431416baa76462817122f6fdeb17a27c674aff2f5417706f11204"
+    },
+    {
+      "path": "work/revision_r2/rabita/data.py",
+      "sha256": "19ef91ae5c60ca754b1cef0f3e504043e97f6890c06ac90ba3037098e55614a0"
+    },
+    {
+      "path": "work/revision_r2/rabita/figures.py",
+      "sha256": "5486cd5a5f35f1b974ca7172a5ba776895d930d883640053dd71302ea71b419b"
+    },
+    {
+      "path": "work/revision_r2/rabita/model.py",
+      "sha256": "7862c7c508b0adc67ae15ce92051cd80e8966956624a6b5b026526ea9d1b00f7"
+    },
+    {
+      "path": "work/revision_r2/rabita/numerics.py",
+      "sha256": "416c45b308a60be1c6d638829d150d084dc5e88fc17411d85515d4d32964b6be"
+    },
+    {
+      "path": "work/revision_r2/rabita/pipeline.py",
+      "sha256": "42c552b0ebfa271e0f61dbddc67ce3f776f854cef2dc740460a69489325e0dae"
+    },
+    {
+      "path": "work/revision_r2/rabita/plan.py",
+      "sha256": "aa6171bcdd80400023975bede0fe8cd1ab514fd3000f821a3c2a8ca8b47add38"
+    },
+    {
+      "path": "work/revision_r2/rabita/stats.py",
+      "sha256": "bcb00a8fafbf5b69c167dc8d7515db723e7e76596bda12a10e361b9dab084df9"
+    },
+    {
+      "path": "work/revision_r2/rabita/util.py",
+      "sha256": "ee309cf5230208f9a1183b093d89e9a961de11d57313db1a6fa0da4dad620b43"
+    },
+    {
+      "path": "work/revision_r2/rabita/v6data.py",
+      "sha256": "be62880e35ef57995bc331f51a64756a89bbb189f205f78ac307c4b238555437"
+    },
+    {
+      "path": "work/revision_r2/rabita/v6model.py",
+      "sha256": "bbf78ca4ed91837ebb2d72d58aac070db54d6bca56e3084adfa4e1cf535451d3"
+    },
+    {
+      "path": "work/revision_r2/rabita/v6pipeline.py",
+      "sha256": "44306026cdac6bfaee4304f20bad4e85b75dcfddde8f18705208c7d6383266f1"
+    },
+    {
+      "path": "work/revision_r2/review/audit_v2/exact_check.py",
+      "sha256": "d212c511e0fde58f6ac138a5b9d78cd7770401a91353adbad714460db20708f5"
+    },
+    {
+      "path": "work/revision_r2/tests/test_core.py",
+      "sha256": "9db5c467fa8a4a858e306a6f6b631126666f7b6471d4d4c76042c83545e20c94"
+    },
+    {
+      "path": "work/revision_r2/tests/test_review_r1.py",
+      "sha256": "34c0caca6d301c9f200618449b1a16de30bfb999d1fb3154159ed929c71d2657"
+    },
+    {
+      "path": "work/revision_r2/tests/test_review_r2.py",
+      "sha256": "0ea0c63ab87ccf2cf2f37ac9a2dd230f8b9f38560b93c193c8be547f5deddaff"
+    },
+    {
+      "path": "work/revision_r2/tests/test_v6.py",
+      "sha256": "934cbf3281ea5917b5f53e0fc82ac84915beae970e3787056ab1c7cacce7da5a"
+    },
+    {
+      "path": "work/full_r2_precision.py",
+      "sha256": "8e315c0f981b48b11e4bb833bbda89a4ed04a38b6e7c19c7b537adb5448270df"
+    },
+    {
+      "path": "work/test_full_r2_precision.py",
+      "sha256": "7abcc5c6d991ba9687111e002c58875875f5bce489e7c91f297692f6fd9519d2"
+    },
+    {
+      "path": "work/precision_supplement.py",
+      "sha256": "76048d8475f51a2f39397d8a50404dc59d567062b6979154e2c64685d73aa2ce"
+    },
+    {
+      "path": "work/v6/source/inputs/D0_PANEL.json",
+      "sha256": "cc919446605a0ad7a434e9527b350a47f05ee79f68c79ffb2fd98c53fc27d923"
+    }
+  ],
+  "input_archive_sha256": "de603d813691006db1c264477fa39afca180451c4f5fbc25ff6654f25cd8b4cd"
+}
